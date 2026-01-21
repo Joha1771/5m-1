@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>m5-1</title>
+    <link href="/src/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="bg-white">
+      <div class="container mx-auto py-[10px] px-[10px]">
+        <div class="flex items-center justify-between">
+          <!-- LOGO (ВСЕГДА ВИДНО) -->
+          <div class="flex-shrink-0 logo">
+            <img src="/public/logo-header.svg" alt="Future Academy Logo" />
+          </div>
+
+          <!-- DESKTOP NAV -->
+          <nav class="hidden lg:block">
+            <ul class="flex items-center gap-[40px]">
+              <li class="flex gap-[10px] items-center text-nowrap">
+                <img src="/public/nav-menu.svg" alt="" />Все курсы
+              </li>
+              <li>Мероприятия</li>
+              <li>Базы знаний</li>
+              <li>Карьера</li>
+              <li class="flex gap-[10px] items-center text-nowrap">
+                <img src="/public/nav-location.svg" alt="" />
+                Нижний Новгород
+                <img src="/public/nav-location-arrow.svg" alt="" />
+              </li>
+              <li>8 800 950-33-98</li>
+              <li class="flex gap-[10px] items-center">
+                <img src="/public/nav-person.svg" alt="" />Войти
+              </li>
+            </ul>
+          </nav>
+
+          <!-- BURGER (ТОЛЬКО MOBILE) -->
+          <div
+            id="menuBtn"
+            class="menu lg:hidden flex flex-col gap-[4px] cursor-pointer z-50"
+          >
+            <span class="line line1"></span>
+            <span class="line line2"></span>
+            <span class="line line3"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <nav
+      id="menu-bar"
+      class="absolute left-0 z-50 w-full h-screen transition-transform duration-300 ease-in-out -translate-x-full bg-white to-0 lg:hidden"
+    >
+      <ul class="flex flex-col gap-[30px] pt-[40px] px-[20px]">
+        <li class="flex gap-[10px] items-center">
+          <img src="/public/nav-menu.svg" alt="" />Все курсы
+        </li>
+        <li>Мероприятия</li>
+        <li>Базы знаний</li>
+        <li>Карьера</li>
+        <li class="flex gap-[10px] items-center">
+          <img src="/public/nav-location.svg" alt="" />
+          Нижний Новгород
+          <img src="/public/nav-location-arrow.svg" alt="" />
+        </li>
+        <li>8 800 950-33-98</li>
+        <li class="flex gap-[10px] items-center">
+          <img src="/public/nav-person.svg" alt="" />Войти
+        </li>
+
+        <!-- MOBILE EXTRA INFO -->
+        <li class="pt-[40px]">г. Москва, ул. Ленина, д. 50</li>
+        <li>info@hodfutureacademy.ru</li>
+
+        <li class="flex gap-[20px] items-center pt-[20px]">
+          <img src="/public/vk-footer.svg" />
+          <img src="/public/insta-footer.svg" />
+          <img src="/public/facebook-footer.svg" />
+          <img src="/public/youtube-footer.svg" />
+          <img src="/public/telegram-footer.svg" />
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="flex items-center justify-center overflow-hidden">
+      <div
+        class="w-full max-w-[1920px] bg-[url('/hero-img.png')] bg-no-repeat bg-[position:72%_top] sm:bg-[position:75%_top] lg:bg-[position:65%_top] min-h-[500px] relative"
+      >
+        <img
+          src="/public/hero-star.svg"
+          alt=""
+          class="absolute right-[0px] top-[85px] lg:right-[150px] xl:right-[357px]"
+        />
+        <img
+          src="/public/circle-hero.svg"
+          alt=""
+          class="absolute left-0 right-[30px] top-[20px] lg:left-[440px] lg:z-1000 xl:left-[892px] xl:z-100"
+        />
+        <img
+          src="/public/arrow2-hero.svg"
+          alt=""
+          class="absolute right-[1030px] top-[240px] lg:left-[340px] lg:z-1000 xl:left-[750px] xl:z-100"
+        />
+        <img
+          src="/public/arrow1-hero.svg"
+          alt=""
+          class="absolute right-[1030px] top-[120px] lg:left-[640px] lg:z-1000 xl:left-[1100px] xl:z-100"
+        />
+
+        <!-- Hero Content -->
+        <div class="pt-[480px] lg:pt-0">
+          <div
+            class="container max-w-[1920px] mx-auto px-[20px] bg-[#00093C] lg:w-[520px] lg:absolute lg:top-0 lg:left-0 xl:w-[970px]"
+          >
+            <div
+              class="flex flex-col gap-[17px] pt-[25px] lg:pt-[50px] pb-[90px] lg:pb-[123px] md:pl-[40px] xl:pl-[200px]"
+            >
+              <!-- Titles -->
+              <h1
+                class="text-white font-bold text-2xl tracking-widest pt-[50px] lg:pt-0 xl:pb-[25px]"
+              >
+                Образовательная платформа
+              </h1>
+              <h2 class="text-2xl font-bold tracking-widest text-white">
+                ХОД Future Academy
+              </h2>
+
+              <!-- Description & Graphics -->
+              <div class="flex flex-col gap-[30px]">
+                <div
+                  class="flex gap-[150px] lg:gap-[200px] max-w-[620px] pt-[30px]"
+                >
+                  <p class="font-medium tracking-widest text-white">
+                    Актуальные знания для новичков и профессионалов
+                  </p>
+                </div>
+
+                <div class="flex gap-[100px]">
+                  <img
+                    src="/public/Arrow5-hero.svg"
+                    alt=""
+                    class="sm:w-[340px] lg:w-[250px]"
+                  />
+                  <img src="/public/triangle-hero.svg" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about pt-[40px] pb-[150px]">
+      <div class="container mx-auto px-[10px]">
+        <div class="wrapper lg:flex lg:gap-[150px] lg:items-center lg:justify-center ">
+          <div
+            class="flex flex-col gap-[20px] rounded-3xl p-[2px] bg-gradient-to-r from-[#F7941D] to-[#27AAE1]"
+          >
+            <div class="relative p-6 bg-white rounded-3xl">
+              <h3 class="text-2xl font-semibold">Кем вы хотите стать?</h3>
+              <p>
+                Пора найти себя <br />
+                и выбрать подходящий курс
+              </p>
+              <p>Удачи!</p>
+              <div class="absolute top-36 left-2">
+                <img src="/public/comment-bird.svg" alt="" />
+              </div>
+            </div>
+          </div>
+          <div
+            class="about-content  flex gap-[36px] lg:gap-[150px] items-baseline justify-center"
+          >
+            <div class="about-content-column1 about-columns">
+              <img src="/public/children.svg" alt="" class="w-[45px]" />
+              <h5 class="text-sm font-bold">Дети</h5>
+              <p class="text-[#4F4F4F] tracking-wider">8 — 14 лет</p>
+            </div>
+            <div class="about-content-column2 about-columns">
+              <img src="/public/children2.svg" alt="" class="w-[45px]" />
+              <h5 class="text-sm font-bold">Подростки</h5>
+              <p class="text-[#4F4F4F] tracking-wider">14 — 18 лет</p>
+            </div>
+            <div class="flex about-content-column3 about-columns">
+              <img src="/public/family.svg" alt="" class="w-[45px]" />
+              <h5 class="text-sm font-bold">Взрослые</h5>
+              <p class="text-[#4F4F4F] tracking-wider">18 — ∞</p>
+            </div>
+          </div>
+ </div>
+          <div class="about-content-cards lg:items-center lg:justify-center flex flex-col lg:flex-row pt-[100px] px-[10px] gap-[10px]">
+
+            <div class="wrapper1">
+            <div class="relative inline-block max-w-[150px]">    
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl ">
+                <p class="text-sm font-medium tracking-wider">Робототехника</p>
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            <div class="relative inline-block max-w-[150px]">
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl">
+               <p class="text-sm font-medium tracking-wider">Создание игр</p> 
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            </div>
+           <div class="relative inline-block">
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl  max-w-[300px]">
+                <p class="text-sm font-medium tracking-wider">3D-моделирование и дизайн
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            <div class="wrapper2">
+            <div class="relative inline-block">
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl">
+                <p class="text-sm font-medium tracking-wider">Web-разработка</p>
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            <div class="relative inline-block">
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl">
+                <p class="text-sm font-medium tracking-wider">Мультимедиа</p>
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            </div>
+            <div class="wrapper3">
+            <div class="relative inline-block">
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl">
+                <p class="text-sm font-medium tracking-wider"> Шахматы</p>
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            <div class="relative inline-block">
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl">
+               <p class="text-sm font-medium tracking-wider"> Блогинг</p>
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            <div class="relative inline-block">
+              <div class="relative z-10 px-6 py-4 bg-white rounded-xl">
+                 <p class="text-sm font-medium tracking-wider"> Soft skills</p>
+              </div>
+              <div
+                class="absolute inset-0 rounded-xl bg-gradient-to-r from-[#F7941D] to-[#27AAE1] blur-xl opacity-70 -z-10"
+              ></div>
+            </div>
+            </div>
+          </div>
+       
+      </div>
+    </section>
+    <script type="module" src="/src/index.js"></script>
+  </body>
+</html>

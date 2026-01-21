@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.menu-open{
+    @apply translate-x-0
+}
+
+.line {
+    @apply w-[22px] h-[2px] bg-[black] transition-all duration-300 ease-linear 
+}
+.border-gradient {
+  @apply border-2 border-solid ; 
+  border-image-slice: 1;
+  border-image-source: linear-gradient(90deg, #F7941D 0%, #27AAE1 100%);
+}
+
+.about-columns{
+    @apply flex flex-col gap-[5px] items-center justify-center
+}
+
+.about-cards{
+    @apply py-[16px] px-[19px] 
+}
